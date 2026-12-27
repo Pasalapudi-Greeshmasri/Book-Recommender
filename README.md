@@ -30,7 +30,7 @@ Python · NLP · VADER · NRC Emotion Lexicon
 git clone https://github.com/Pasalapudi-Greeshmasri/Book-Recommender.git
 cd Book-Recommender
 pip install -r requirements.txt
-python YOUR_FILE.py
+python app.py
 ```
 
 ## About the NRC Emotion Lexicon
