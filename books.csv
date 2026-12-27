@@ -1,0 +1,401 @@
+book_id,title,author,genre,description,review_text,rating
+1,Beneath Garden of Glass,A. Rowen,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,"It was an okay read, nothing special but not bad either.",3.22
+2,After Silence,M. Castillo,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,I found the main character frustrating and hard to root for.,3.09
+3,Before Garden,P. Andersson,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,"Worth a library borrow, maybe not a purchase.",3.75
+4,A Tide Untold,R. Bhatt,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,Decent premise but the execution was uneven.,3.52
+5,After Harbor Untold,M. Castillo,Historical Fiction,A seamstress in Reconstruction-era Charleston stitches coded messages into quilts for the Underground Railroad's successors.,"Such an emotionally resonant story, it stayed with me for days.",4.38
+6,After Harbor Rewritten,A. Rowen,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,Disappointing ending after such a strong start.,3.04
+7,A Harbor,T. Marchetti,Literary Fiction,An immigrant's fragmented memory of two countries slowly reassembles into a single story.,"Some parts were engaging, others felt like filler.",4.08
+8,After Signal Rewritten,S. Lindqvist,Romance,Two rival chefs are forced to share a food truck and slowly fall for each other over burnt croissants.,"Some parts were engaging, others felt like filler.",4.05
+9,A Signal,T. Marchetti,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.",Decent premise but the execution was uneven.,4.01
+10,After Tide Untold,S. Lindqvist,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,"Such an emotionally resonant story, it stayed with me for days.",4.84
+11,A Silence Untold,T. Marchetti,Fantasy,"An exiled princess bargains with a dying god to reclaim her throne, at a terrible cost.","It was an okay read, nothing special but not bad either.",3.73
+12,Beneath Garden Rewritten,P. Andersson,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,"Worth a library borrow, maybe not a purchase.",3.72
+13,A Signal,R. Bhatt,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,"A fairly standard entry in the genre, does what it says.",3.77
+14,A Vault,T. Marchetti,Biography,The untold story of an engineer whose overlooked designs quietly reshaped modern aviation.,"I couldn't put this book down, the pacing was perfect.",4.22
+15,After Harbor Rewritten,J. Okafor,Science Fiction,Colonists on a terraformed moon discover the planet's ecosystem is quietly adapting to them.,"Worth a library borrow, maybe not a purchase.",3.7
+16,The Harbor,R. Bhatt,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,"One of the best books I've read this year, highly recommend.",4.21
+17,A Vault,R. Bhatt,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"One of the best books I've read this year, highly recommend.",4.66
+18,The Signal,J. Okafor,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,Decent premise but the execution was uneven.,4.01
+19,Before Silence,J. Okafor,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"It was an okay read, nothing special but not bad either.",3.6
+20,A Silence of Glass,T. Marchetti,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"I couldn't put this book down, the pacing was perfect.",4.45
+21,Before Ledger of Glass,E. Fontaine,Romance,Two rival chefs are forced to share a food truck and slowly fall for each other over burnt croissants.,"A fairly standard entry in the genre, does what it says.",4.08
+22,Before Tide of Glass,R. Bhatt,Science Fiction,Colonists on a terraformed moon discover the planet's ecosystem is quietly adapting to them.,Beautifully written with characters that felt completely real.,4.58
+23,Beneath Vault,L. Nakamura,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,Decent premise but the execution was uneven.,3.8
+24,The Garden,M. Castillo,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"It was an okay read, nothing special but not bad either.",3.41
+25,The Ember,S. Lindqvist,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,"Some parts were engaging, others felt like filler.",3.89
+26,A Vault of Glass,S. Lindqvist,Self-Help,A guide to making better decisions faster by trusting structured intuition.,The twist at the end genuinely surprised me in the best way.,4.27
+27,After Ember Rewritten,M. Castillo,Fantasy,"An exiled princess bargains with a dying god to reclaim her throne, at a terrible cost.","It was an okay read, nothing special but not bad either.",3.74
+28,Beneath Harbor of Glass,A. Rowen,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"A fairly standard entry in the genre, does what it says.",3.35
+29,A Signal Rewritten,J. Okafor,Self-Help,"Short, science-backed exercises for turning chronic self-doubt into steady confidence.","It was an okay read, nothing special but not bad either.",3.47
+30,The Silence,K. Osei,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,Beautifully written with characters that felt completely real.,4.57
+31,After Garden Rewritten,L. Nakamura,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.",Beautifully written with characters that felt completely real.,4.51
+32,Beneath Vault Untold,A. Rowen,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"A fairly standard entry in the genre, does what it says.",3.76
+33,Beneath Garden,J. Okafor,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,"A fairly standard entry in the genre, does what it says.",3.97
+34,The Vault,T. Marchetti,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,"Such an emotionally resonant story, it stayed with me for days.",4.55
+35,The Ledger,A. Rowen,Science Fiction,Colonists on a terraformed moon discover the planet's ecosystem is quietly adapting to them.,Decent premise but the execution was uneven.,3.99
+36,A Silence,M. Castillo,Biography,The story of a reluctant activist who became the face of a movement she never sought.,The dialogue felt stiff and unnatural throughout.,3.05
+37,Beneath Garden Untold,K. Osei,Literary Fiction,"A quiet meditation on grief, told through a year of a widow's letters she never sends.","Worth a library borrow, maybe not a purchase.",3.45
+38,Beneath Harbor,R. Bhatt,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.","A fairly standard entry in the genre, does what it says.",3.81
+39,A Signal of Glass,M. Castillo,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,"I couldn't put this book down, the pacing was perfect.",4.59
+40,A Vault,T. Marchetti,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"A fairly standard entry in the genre, does what it says.",4.14
+41,Before Signal,A. Rowen,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,Beautifully written with characters that felt completely real.,4.61
+42,Before Ledger Untold,M. Castillo,Horror,"A family moves into a house that remembers every previous owner, and wants one more.",Decent premise but the execution was uneven.,3.53
+43,Beneath Vault Untold,S. Lindqvist,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"I couldn't put this book down, the pacing was perfect.",4.51
+44,The Silence Untold,L. Nakamura,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"One of the best books I've read this year, highly recommend.",4.24
+45,After Silence,E. Fontaine,Science Fiction,Colonists on a terraformed moon discover the planet's ecosystem is quietly adapting to them.,I found the main character frustrating and hard to root for.,3.03
+46,Before Ledger Rewritten,A. Rowen,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,Disappointing ending after such a strong start.,3.19
+47,A Garden,A. Rowen,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.","A fairly standard entry in the genre, does what it says.",3.65
+48,A Garden of Glass,P. Andersson,Biography,The story of a reluctant activist who became the face of a movement she never sought.,Beautifully written with characters that felt completely real.,4.76
+49,Beneath Tide of Glass,A. Rowen,Biography,The untold story of an engineer whose overlooked designs quietly reshaped modern aviation.,"It was an okay read, nothing special but not bad either.",3.5
+50,A Garden Rewritten,A. Rowen,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,Decent premise but the execution was uneven.,3.65
+51,A Tide Untold,A. Rowen,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,"It was an okay read, nothing special but not bad either.",3.52
+52,Before Tide,T. Marchetti,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"It was an okay read, nothing special but not bad either.",3.61
+53,Before Signal,R. Bhatt,Romance,Two rival chefs are forced to share a food truck and slowly fall for each other over burnt croissants.,Too many subplots that never really went anywhere.,3.14
+54,Before Harbor Rewritten,T. Marchetti,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.",Beautifully written with characters that felt completely real.,4.5
+55,After Silence,A. Rowen,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"Such an emotionally resonant story, it stayed with me for days.",4.57
+56,The Ember,T. Marchetti,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"It was an okay read, nothing special but not bad either.",3.58
+57,After Ember Rewritten,K. Osei,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,"A fairly standard entry in the genre, does what it says.",4.13
+58,After Ledger,S. Lindqvist,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.","Worth a library borrow, maybe not a purchase.",3.96
+59,Beneath Garden Rewritten,A. Rowen,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,"Such an emotionally resonant story, it stayed with me for days.",4.27
+60,After Garden,E. Fontaine,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.",Decent premise but the execution was uneven.,3.83
+61,Before Ember,R. Bhatt,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,Beautifully written with characters that felt completely real.,4.33
+62,A Silence,S. Lindqvist,Horror,"A family moves into a house that remembers every previous owner, and wants one more.","Worth a library borrow, maybe not a purchase.",3.46
+63,After Garden Rewritten,M. Castillo,Literary Fiction,"A quiet meditation on grief, told through a year of a widow's letters she never sends.",Decent premise but the execution was uneven.,3.86
+64,After Garden of Glass,A. Rowen,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,"Such an emotionally resonant story, it stayed with me for days.",4.3
+65,A Harbor Rewritten,A. Rowen,Self-Help,A guide to making better decisions faster by trusting structured intuition.,"Worth a library borrow, maybe not a purchase.",3.21
+66,Beneath Vault,K. Osei,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,"Such an emotionally resonant story, it stayed with me for days.",4.32
+67,A Vault Rewritten,K. Osei,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,Decent premise but the execution was uneven.,3.49
+68,A Signal Rewritten,K. Osei,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,Disappointing ending after such a strong start.,3.04
+69,Beneath Harbor of Glass,R. Bhatt,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"Worth a library borrow, maybe not a purchase.",3.25
+70,After Tide Untold,S. Lindqvist,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,"Worth a library borrow, maybe not a purchase.",3.93
+71,After Silence,S. Lindqvist,Mystery,"When a locked-room murder baffles the police, an amateur sleuth with a photographic memory steps in.","It was an okay read, nothing special but not bad either.",3.69
+72,After Garden Rewritten,R. Bhatt,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.","Worth a library borrow, maybe not a purchase.",3.41
+73,Beneath Tide of Glass,A. Rowen,Self-Help,"Short, science-backed exercises for turning chronic self-doubt into steady confidence.",Beautifully written with characters that felt completely real.,4.37
+74,After Silence,K. Osei,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,Decent premise but the execution was uneven.,4.05
+75,Beneath Tide Untold,J. Okafor,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,"Some parts were engaging, others felt like filler.",3.39
+76,After Signal,L. Nakamura,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.","A fairly standard entry in the genre, does what it says.",3.83
+77,The Silence,T. Marchetti,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,Beautifully written with characters that felt completely real.,4.65
+78,A Ledger Rewritten,P. Andersson,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,"A fairly standard entry in the genre, does what it says.",4.09
+79,Beneath Ember of Glass,E. Fontaine,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,"It was an okay read, nothing special but not bad either.",4.01
+80,Before Silence Untold,R. Bhatt,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,"Worth a library borrow, maybe not a purchase.",3.97
+81,Before Garden,S. Lindqvist,Biography,The untold story of an engineer whose overlooked designs quietly reshaped modern aviation.,"Some parts were engaging, others felt like filler.",4.13
+82,The Ember,M. Castillo,Literary Fiction,An immigrant's fragmented memory of two countries slowly reassembles into a single story.,"Some parts were engaging, others felt like filler.",3.77
+83,Beneath Silence Rewritten,K. Osei,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,"I couldn't put this book down, the pacing was perfect.",4.33
+84,After Ledger Rewritten,T. Marchetti,Biography,The story of a reluctant activist who became the face of a movement she never sought.,"A fairly standard entry in the genre, does what it says.",3.31
+85,After Vault Rewritten,P. Andersson,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"Such an emotionally resonant story, it stayed with me for days.",4.34
+86,The Signal Rewritten,T. Marchetti,Horror,"A family moves into a house that remembers every previous owner, and wants one more.","Worth a library borrow, maybe not a purchase.",3.46
+87,After Ember,P. Andersson,Literary Fiction,An immigrant's fragmented memory of two countries slowly reassembles into a single story.,"Some parts were engaging, others felt like filler.",3.86
+88,Beneath Signal Untold,E. Fontaine,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,"A fairly standard entry in the genre, does what it says.",3.52
+89,Before Garden,K. Osei,Horror,"A family moves into a house that remembers every previous owner, and wants one more.","Worth a library borrow, maybe not a purchase.",3.45
+90,After Vault Rewritten,K. Osei,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,"I couldn't put this book down, the pacing was perfect.",4.28
+91,A Signal,S. Lindqvist,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,"A fairly standard entry in the genre, does what it says.",3.68
+92,Before Ember Untold,T. Marchetti,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,"Some parts were engaging, others felt like filler.",4.14
+93,The Garden Untold,R. Bhatt,Horror,"A family moves into a house that remembers every previous owner, and wants one more.",The dialogue felt stiff and unnatural throughout.,3.17
+94,After Signal,S. Lindqvist,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,"Such an emotionally resonant story, it stayed with me for days.",4.76
+95,A Signal of Glass,R. Bhatt,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"Some parts were engaging, others felt like filler.",3.66
+96,Beneath Silence,K. Osei,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,Decent premise but the execution was uneven.,3.94
+97,Before Signal Rewritten,M. Castillo,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,"Some parts were engaging, others felt like filler.",3.84
+98,After Harbor,A. Rowen,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.","It was an okay read, nothing special but not bad either.",3.73
+99,A Signal,A. Rowen,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"I couldn't put this book down, the pacing was perfect.",4.88
+100,Before Garden,L. Nakamura,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,"Worth a library borrow, maybe not a purchase.",3.69
+101,Beneath Silence,P. Andersson,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,"I couldn't put this book down, the pacing was perfect.",4.68
+102,The Ledger of Glass,S. Lindqvist,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"It was an okay read, nothing special but not bad either.",3.31
+103,After Vault Untold,A. Rowen,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.",Disappointing ending after such a strong start.,2.85
+104,A Signal,E. Fontaine,Horror,"A family moves into a house that remembers every previous owner, and wants one more.",Decent premise but the execution was uneven.,4.08
+105,A Ledger Untold,M. Castillo,Biography,The story of a reluctant activist who became the face of a movement she never sought.,"I couldn't put this book down, the pacing was perfect.",4.34
+106,Before Signal Rewritten,J. Okafor,Mystery,"When a locked-room murder baffles the police, an amateur sleuth with a photographic memory steps in.",Disappointing ending after such a strong start.,3.18
+107,Before Vault Rewritten,R. Bhatt,Biography,The story of a reluctant activist who became the face of a movement she never sought.,The plot dragged in the middle and I nearly gave up.,3.05
+108,Beneath Silence,T. Marchetti,Biography,The story of a reluctant activist who became the face of a movement she never sought.,"A fairly standard entry in the genre, does what it says.",3.43
+109,Beneath Silence of Glass,A. Rowen,Literary Fiction,An immigrant's fragmented memory of two countries slowly reassembles into a single story.,"Worth a library borrow, maybe not a purchase.",3.83
+110,After Vault,J. Okafor,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"Worth a library borrow, maybe not a purchase.",3.83
+111,The Ledger Untold,T. Marchetti,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"Worth a library borrow, maybe not a purchase.",3.74
+112,The Vault,L. Nakamura,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"Some parts were engaging, others felt like filler.",3.59
+113,The Vault Rewritten,L. Nakamura,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,The dialogue felt stiff and unnatural throughout.,2.95
+114,After Silence of Glass,P. Andersson,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.",Decent premise but the execution was uneven.,3.5
+115,After Harbor,E. Fontaine,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"Such an emotionally resonant story, it stayed with me for days.",4.74
+116,Before Silence,J. Okafor,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,Decent premise but the execution was uneven.,3.74
+117,A Vault Untold,E. Fontaine,Romance,Two rival chefs are forced to share a food truck and slowly fall for each other over burnt croissants.,"Some parts were engaging, others felt like filler.",3.88
+118,A Vault,E. Fontaine,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,Decent premise but the execution was uneven.,3.24
+119,A Harbor Untold,K. Osei,Literary Fiction,An immigrant's fragmented memory of two countries slowly reassembles into a single story.,The twist at the end genuinely surprised me in the best way.,4.25
+120,The Signal Untold,K. Osei,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.","Such an emotionally resonant story, it stayed with me for days.",4.36
+121,Before Vault Untold,J. Okafor,Self-Help,"Short, science-backed exercises for turning chronic self-doubt into steady confidence.","A fairly standard entry in the genre, does what it says.",3.62
+122,A Garden,E. Fontaine,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"Worth a library borrow, maybe not a purchase.",3.7
+123,After Tide Rewritten,T. Marchetti,Mystery,A cold case reopens when new evidence links it to a string of unsolved disappearances.,Beautifully written with characters that felt completely real.,4.83
+124,Before Ember,A. Rowen,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,The twist at the end genuinely surprised me in the best way.,4.44
+125,The Ledger Rewritten,K. Osei,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,Beautifully written with characters that felt completely real.,4.43
+126,Beneath Tide,E. Fontaine,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"Such an emotionally resonant story, it stayed with me for days.",4.39
+127,After Silence,T. Marchetti,Biography,The story of a reluctant activist who became the face of a movement she never sought.,Disappointing ending after such a strong start.,3.01
+128,The Harbor Rewritten,M. Castillo,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"Some parts were engaging, others felt like filler.",3.29
+129,The Signal Untold,A. Rowen,Mystery,"When a locked-room murder baffles the police, an amateur sleuth with a photographic memory steps in.",Decent premise but the execution was uneven.,3.69
+130,Before Ledger of Glass,K. Osei,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"A fairly standard entry in the genre, does what it says.",3.31
+131,A Vault,P. Andersson,Biography,The story of a reluctant activist who became the face of a movement she never sought.,"Worth a library borrow, maybe not a purchase.",3.23
+132,The Vault Untold,E. Fontaine,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,Decent premise but the execution was uneven.,4.1
+133,Before Signal Rewritten,E. Fontaine,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"Worth a library borrow, maybe not a purchase.",4.12
+134,After Harbor of Glass,S. Lindqvist,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,"Some parts were engaging, others felt like filler.",3.7
+135,Beneath Silence Rewritten,R. Bhatt,Literary Fiction,An immigrant's fragmented memory of two countries slowly reassembles into a single story.,"A fairly standard entry in the genre, does what it says.",3.51
+136,After Signal of Glass,P. Andersson,Mystery,A cold case reopens when new evidence links it to a string of unsolved disappearances.,"Some parts were engaging, others felt like filler.",4.01
+137,Beneath Ledger,S. Lindqvist,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,"I couldn't put this book down, the pacing was perfect.",4.51
+138,Before Ember of Glass,E. Fontaine,Horror,"A family moves into a house that remembers every previous owner, and wants one more.",Disappointing ending after such a strong start.,3.08
+139,A Ledger,L. Nakamura,Historical Fiction,A seamstress in Reconstruction-era Charleston stitches coded messages into quilts for the Underground Railroad's successors.,"One of the best books I've read this year, highly recommend.",4.44
+140,A Signal Rewritten,K. Osei,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,"One of the best books I've read this year, highly recommend.",4.71
+141,The Ledger of Glass,M. Castillo,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.",The twist at the end genuinely surprised me in the best way.,4.41
+142,After Silence Untold,T. Marchetti,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,"Worth a library borrow, maybe not a purchase.",3.92
+143,After Ember,R. Bhatt,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"Worth a library borrow, maybe not a purchase.",4.1
+144,Beneath Garden,P. Andersson,Mystery,A cold case reopens when new evidence links it to a string of unsolved disappearances.,"Worth a library borrow, maybe not a purchase.",4.05
+145,A Silence,L. Nakamura,Horror,"A family moves into a house that remembers every previous owner, and wants one more.","Worth a library borrow, maybe not a purchase.",3.57
+146,Before Ledger Rewritten,M. Castillo,Romance,Two rival chefs are forced to share a food truck and slowly fall for each other over burnt croissants.,"A fairly standard entry in the genre, does what it says.",3.8
+147,A Tide,P. Andersson,Biography,The story of a reluctant activist who became the face of a movement she never sought.,"Such an emotionally resonant story, it stayed with me for days.",4.36
+148,Beneath Garden Rewritten,R. Bhatt,Biography,The untold story of an engineer whose overlooked designs quietly reshaped modern aviation.,Decent premise but the execution was uneven.,3.79
+149,Beneath Ember,M. Castillo,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,Decent premise but the execution was uneven.,3.72
+150,A Silence,E. Fontaine,Romance,Two rival chefs are forced to share a food truck and slowly fall for each other over burnt croissants.,Beautifully written with characters that felt completely real.,4.27
+151,The Garden,P. Andersson,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,Decent premise but the execution was uneven.,3.4
+152,The Signal of Glass,J. Okafor,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"Such an emotionally resonant story, it stayed with me for days.",4.82
+153,The Ledger,J. Okafor,Horror,"A family moves into a house that remembers every previous owner, and wants one more.",Decent premise but the execution was uneven.,3.66
+154,A Signal,T. Marchetti,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,Too many subplots that never really went anywhere.,3.19
+155,The Vault Rewritten,M. Castillo,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,"Such an emotionally resonant story, it stayed with me for days.",4.26
+156,Before Garden,M. Castillo,Literary Fiction,"A quiet meditation on grief, told through a year of a widow's letters she never sends.",The dialogue felt stiff and unnatural throughout.,2.9
+157,The Silence Rewritten,E. Fontaine,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,The twist at the end genuinely surprised me in the best way.,4.38
+158,After Harbor,E. Fontaine,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,Decent premise but the execution was uneven.,3.6
+159,Before Ember Rewritten,J. Okafor,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"Such an emotionally resonant story, it stayed with me for days.",4.88
+160,Before Tide,E. Fontaine,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"I couldn't put this book down, the pacing was perfect.",4.28
+161,After Garden Rewritten,S. Lindqvist,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,"Worth a library borrow, maybe not a purchase.",3.63
+162,The Ember Rewritten,L. Nakamura,Biography,The story of a reluctant activist who became the face of a movement she never sought.,"Some parts were engaging, others felt like filler.",3.58
+163,After Harbor,J. Okafor,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"I couldn't put this book down, the pacing was perfect.",4.35
+164,Beneath Ledger,M. Castillo,Biography,The story of a reluctant activist who became the face of a movement she never sought.,The dialogue felt stiff and unnatural throughout.,2.97
+165,The Tide Untold,T. Marchetti,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,The twist at the end genuinely surprised me in the best way.,4.44
+166,Beneath Ember,R. Bhatt,Mystery,A cold case reopens when new evidence links it to a string of unsolved disappearances.,Decent premise but the execution was uneven.,3.97
+167,The Ember,E. Fontaine,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,"Some parts were engaging, others felt like filler.",3.67
+168,Before Silence,S. Lindqvist,Literary Fiction,"A quiet meditation on grief, told through a year of a widow's letters she never sends.","One of the best books I've read this year, highly recommend.",4.58
+169,Beneath Ember Untold,J. Okafor,Mystery,"When a locked-room murder baffles the police, an amateur sleuth with a photographic memory steps in.",I found the main character frustrating and hard to root for.,2.65
+170,A Silence,L. Nakamura,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,Beautifully written with characters that felt completely real.,4.2
+171,Beneath Ledger Untold,L. Nakamura,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"Some parts were engaging, others felt like filler.",3.58
+172,The Ledger of Glass,P. Andersson,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"I couldn't put this book down, the pacing was perfect.",4.22
+173,After Vault,R. Bhatt,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"Some parts were engaging, others felt like filler.",3.79
+174,Beneath Tide,K. Osei,Fantasy,"An exiled princess bargains with a dying god to reclaim her throne, at a terrible cost.","A fairly standard entry in the genre, does what it says.",3.53
+175,Beneath Silence of Glass,K. Osei,Self-Help,A guide to making better decisions faster by trusting structured intuition.,"A fairly standard entry in the genre, does what it says.",3.72
+176,Beneath Garden of Glass,A. Rowen,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,"One of the best books I've read this year, highly recommend.",4.23
+177,After Tide of Glass,M. Castillo,Historical Fiction,A seamstress in Reconstruction-era Charleston stitches coded messages into quilts for the Underground Railroad's successors.,The dialogue felt stiff and unnatural throughout.,3.2
+178,Beneath Harbor Rewritten,K. Osei,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,"I couldn't put this book down, the pacing was perfect.",4.41
+179,The Ember,A. Rowen,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"Worth a library borrow, maybe not a purchase.",3.77
+180,After Silence Untold,R. Bhatt,Biography,The untold story of an engineer whose overlooked designs quietly reshaped modern aviation.,"A fairly standard entry in the genre, does what it says.",3.3
+181,After Harbor of Glass,T. Marchetti,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,"Worth a library borrow, maybe not a purchase.",3.78
+182,Beneath Ember of Glass,M. Castillo,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,Decent premise but the execution was uneven.,3.62
+183,The Garden Untold,K. Osei,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,Decent premise but the execution was uneven.,3.65
+184,Beneath Garden of Glass,M. Castillo,Fantasy,"An exiled princess bargains with a dying god to reclaim her throne, at a terrible cost.","It was an okay read, nothing special but not bad either.",4.0
+185,Before Vault,E. Fontaine,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.","A fairly standard entry in the genre, does what it says.",4.06
+186,After Harbor Rewritten,T. Marchetti,Historical Fiction,A seamstress in Reconstruction-era Charleston stitches coded messages into quilts for the Underground Railroad's successors.,"Some parts were engaging, others felt like filler.",3.79
+187,Beneath Harbor Untold,P. Andersson,Horror,"A family moves into a house that remembers every previous owner, and wants one more.","It was an okay read, nothing special but not bad either.",3.82
+188,The Harbor,T. Marchetti,Mystery,"When a locked-room murder baffles the police, an amateur sleuth with a photographic memory steps in.","Worth a library borrow, maybe not a purchase.",3.99
+189,The Vault,P. Andersson,Self-Help,A guide to making better decisions faster by trusting structured intuition.,"Some parts were engaging, others felt like filler.",4.07
+190,A Silence Rewritten,E. Fontaine,Literary Fiction,An immigrant's fragmented memory of two countries slowly reassembles into a single story.,Disappointing ending after such a strong start.,3.12
+191,A Silence of Glass,K. Osei,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,"Worth a library borrow, maybe not a purchase.",4.15
+192,A Ember Untold,K. Osei,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,The twist at the end genuinely surprised me in the best way.,4.55
+193,Before Silence Untold,T. Marchetti,Biography,The story of a reluctant activist who became the face of a movement she never sought.,The plot dragged in the middle and I nearly gave up.,3.0
+194,Beneath Ledger Untold,L. Nakamura,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,I found the main character frustrating and hard to root for.,3.05
+195,After Ledger,R. Bhatt,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"It was an okay read, nothing special but not bad either.",4.15
+196,Beneath Ledger,K. Osei,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,Too many subplots that never really went anywhere.,3.09
+197,Beneath Signal of Glass,T. Marchetti,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,"One of the best books I've read this year, highly recommend.",4.65
+198,A Ledger,S. Lindqvist,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,"It was an okay read, nothing special but not bad either.",3.55
+199,Before Silence Untold,K. Osei,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,"Such an emotionally resonant story, it stayed with me for days.",4.44
+200,A Ledger of Glass,P. Andersson,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.","Such an emotionally resonant story, it stayed with me for days.",4.35
+201,After Ember of Glass,E. Fontaine,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,"Such an emotionally resonant story, it stayed with me for days.",4.72
+202,Before Garden Untold,E. Fontaine,Horror,"A family moves into a house that remembers every previous owner, and wants one more.",The twist at the end genuinely surprised me in the best way.,4.71
+203,Before Vault Rewritten,T. Marchetti,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,The twist at the end genuinely surprised me in the best way.,4.24
+204,A Garden,K. Osei,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,"Some parts were engaging, others felt like filler.",3.22
+205,Before Harbor,E. Fontaine,Mystery,"When a locked-room murder baffles the police, an amateur sleuth with a photographic memory steps in.","One of the best books I've read this year, highly recommend.",4.39
+206,After Ledger Rewritten,J. Okafor,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,I found the main character frustrating and hard to root for.,3.09
+207,After Silence Rewritten,T. Marchetti,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,Decent premise but the execution was uneven.,3.87
+208,A Silence Untold,M. Castillo,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"One of the best books I've read this year, highly recommend.",4.58
+209,Beneath Vault of Glass,J. Okafor,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,The twist at the end genuinely surprised me in the best way.,4.22
+210,The Silence Untold,P. Andersson,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,Decent premise but the execution was uneven.,3.4
+211,After Harbor Untold,P. Andersson,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,"It was an okay read, nothing special but not bad either.",3.44
+212,Before Vault,S. Lindqvist,Mystery,"When a locked-room murder baffles the police, an amateur sleuth with a photographic memory steps in.",Too many subplots that never really went anywhere.,3.14
+213,Before Garden of Glass,K. Osei,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"It was an okay read, nothing special but not bad either.",3.55
+214,Before Tide of Glass,T. Marchetti,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"It was an okay read, nothing special but not bad either.",4.08
+215,Before Silence Rewritten,T. Marchetti,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,"I couldn't put this book down, the pacing was perfect.",4.44
+216,The Ember,T. Marchetti,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"It was an okay read, nothing special but not bad either.",3.64
+217,The Ember,T. Marchetti,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,Decent premise but the execution was uneven.,3.63
+218,A Ledger,E. Fontaine,Self-Help,A guide to making better decisions faster by trusting structured intuition.,"Worth a library borrow, maybe not a purchase.",4.16
+219,The Garden,R. Bhatt,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,"Some parts were engaging, others felt like filler.",3.59
+220,After Signal,L. Nakamura,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,Beautifully written with characters that felt completely real.,4.21
+221,Beneath Signal,T. Marchetti,Horror,"A family moves into a house that remembers every previous owner, and wants one more.",The twist at the end genuinely surprised me in the best way.,4.29
+222,Beneath Ledger Rewritten,E. Fontaine,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"Some parts were engaging, others felt like filler.",4.12
+223,After Harbor Rewritten,R. Bhatt,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,Decent premise but the execution was uneven.,4.0
+224,The Harbor Untold,R. Bhatt,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,"Some parts were engaging, others felt like filler.",4.08
+225,After Ledger Rewritten,P. Andersson,Self-Help,A guide to making better decisions faster by trusting structured intuition.,"It was an okay read, nothing special but not bad either.",3.65
+226,Beneath Silence,P. Andersson,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.","Worth a library borrow, maybe not a purchase.",4.09
+227,A Silence of Glass,K. Osei,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,The twist at the end genuinely surprised me in the best way.,4.38
+228,A Ember Untold,J. Okafor,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,"A fairly standard entry in the genre, does what it says.",3.7
+229,After Ember Untold,P. Andersson,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,"It was an okay read, nothing special but not bad either.",3.79
+230,Beneath Tide Untold,J. Okafor,Literary Fiction,An immigrant's fragmented memory of two countries slowly reassembles into a single story.,Decent premise but the execution was uneven.,4.06
+231,A Vault,A. Rowen,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,"A fairly standard entry in the genre, does what it says.",3.7
+232,After Garden,R. Bhatt,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"Worth a library borrow, maybe not a purchase.",3.53
+233,The Vault of Glass,M. Castillo,Fantasy,"An exiled princess bargains with a dying god to reclaim her throne, at a terrible cost.",The twist at the end genuinely surprised me in the best way.,4.5
+234,Beneath Harbor,T. Marchetti,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,"Some parts were engaging, others felt like filler.",3.93
+235,Before Garden,J. Okafor,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.",Beautifully written with characters that felt completely real.,4.81
+236,Beneath Ember Rewritten,E. Fontaine,Fantasy,"An exiled princess bargains with a dying god to reclaim her throne, at a terrible cost.","Such an emotionally resonant story, it stayed with me for days.",4.3
+237,The Signal Rewritten,P. Andersson,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,The twist at the end genuinely surprised me in the best way.,4.97
+238,Before Harbor of Glass,L. Nakamura,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,"I couldn't put this book down, the pacing was perfect.",4.74
+239,Before Ember of Glass,E. Fontaine,Self-Help,A guide to making better decisions faster by trusting structured intuition.,"Such an emotionally resonant story, it stayed with me for days.",4.45
+240,After Silence,J. Okafor,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"Some parts were engaging, others felt like filler.",3.89
+241,A Ember,J. Okafor,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.","I couldn't put this book down, the pacing was perfect.",4.49
+242,Before Signal of Glass,S. Lindqvist,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"A fairly standard entry in the genre, does what it says.",4.03
+243,A Ledger of Glass,M. Castillo,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,"A fairly standard entry in the genre, does what it says.",4.08
+244,The Harbor,P. Andersson,Historical Fiction,A seamstress in Reconstruction-era Charleston stitches coded messages into quilts for the Underground Railroad's successors.,"Such an emotionally resonant story, it stayed with me for days.",4.64
+245,After Silence Rewritten,S. Lindqvist,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"Such an emotionally resonant story, it stayed with me for days.",4.47
+246,A Tide Untold,R. Bhatt,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,"It was an okay read, nothing special but not bad either.",3.8
+247,After Vault of Glass,E. Fontaine,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.",Decent premise but the execution was uneven.,3.63
+248,Beneath Tide of Glass,T. Marchetti,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"Such an emotionally resonant story, it stayed with me for days.",4.23
+249,A Vault,M. Castillo,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,Decent premise but the execution was uneven.,3.5
+250,Beneath Tide,M. Castillo,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,Decent premise but the execution was uneven.,3.75
+251,Beneath Garden of Glass,P. Andersson,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"A fairly standard entry in the genre, does what it says.",3.87
+252,After Silence,E. Fontaine,Self-Help,"Short, science-backed exercises for turning chronic self-doubt into steady confidence.","Such an emotionally resonant story, it stayed with me for days.",4.63
+253,Before Ember,S. Lindqvist,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,Too many subplots that never really went anywhere.,2.94
+254,Before Silence,E. Fontaine,Literary Fiction,"A quiet meditation on grief, told through a year of a widow's letters she never sends.","Some parts were engaging, others felt like filler.",3.77
+255,The Tide,L. Nakamura,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.",Decent premise but the execution was uneven.,3.96
+256,The Tide,K. Osei,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.","A fairly standard entry in the genre, does what it says.",3.8
+257,Before Harbor of Glass,P. Andersson,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,The twist at the end genuinely surprised me in the best way.,4.75
+258,Beneath Ledger of Glass,T. Marchetti,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"Worth a library borrow, maybe not a purchase.",4.0
+259,The Ledger Untold,A. Rowen,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,"Such an emotionally resonant story, it stayed with me for days.",4.3
+260,Before Ledger Untold,J. Okafor,Self-Help,A guide to making better decisions faster by trusting structured intuition.,"One of the best books I've read this year, highly recommend.",4.59
+261,Beneath Ember,L. Nakamura,Science Fiction,Colonists on a terraformed moon discover the planet's ecosystem is quietly adapting to them.,"Such an emotionally resonant story, it stayed with me for days.",4.34
+262,After Silence Untold,P. Andersson,Self-Help,"Short, science-backed exercises for turning chronic self-doubt into steady confidence.","It was an okay read, nothing special but not bad either.",3.61
+263,The Vault Untold,P. Andersson,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"Such an emotionally resonant story, it stayed with me for days.",4.71
+264,The Vault of Glass,S. Lindqvist,Literary Fiction,An immigrant's fragmented memory of two countries slowly reassembles into a single story.,"A fairly standard entry in the genre, does what it says.",3.9
+265,A Silence,J. Okafor,Biography,The story of a reluctant activist who became the face of a movement she never sought.,"I couldn't put this book down, the pacing was perfect.",4.64
+266,Beneath Tide of Glass,A. Rowen,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,Decent premise but the execution was uneven.,3.74
+267,After Silence of Glass,K. Osei,Biography,The story of a reluctant activist who became the face of a movement she never sought.,"A fairly standard entry in the genre, does what it says.",3.89
+268,After Ember of Glass,E. Fontaine,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"A fairly standard entry in the genre, does what it says.",3.81
+269,Beneath Vault of Glass,K. Osei,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.","One of the best books I've read this year, highly recommend.",4.67
+270,Beneath Signal of Glass,R. Bhatt,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,"Worth a library borrow, maybe not a purchase.",4.12
+271,Before Signal Untold,E. Fontaine,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.",The dialogue felt stiff and unnatural throughout.,3.18
+272,A Signal,L. Nakamura,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"It was an okay read, nothing special but not bad either.",3.54
+273,Beneath Vault of Glass,E. Fontaine,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"A fairly standard entry in the genre, does what it says.",3.37
+274,Beneath Ledger,K. Osei,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"A fairly standard entry in the genre, does what it says.",4.02
+275,Before Garden of Glass,S. Lindqvist,Fantasy,"An exiled princess bargains with a dying god to reclaim her throne, at a terrible cost.",Too many subplots that never really went anywhere.,2.94
+276,A Silence,E. Fontaine,Historical Fiction,A seamstress in Reconstruction-era Charleston stitches coded messages into quilts for the Underground Railroad's successors.,Beautifully written with characters that felt completely real.,4.77
+277,A Signal Untold,E. Fontaine,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"It was an okay read, nothing special but not bad either.",3.53
+278,Before Silence of Glass,P. Andersson,Romance,Two rival chefs are forced to share a food truck and slowly fall for each other over burnt croissants.,Decent premise but the execution was uneven.,3.75
+279,A Signal,L. Nakamura,Mystery,"When a locked-room murder baffles the police, an amateur sleuth with a photographic memory steps in.",The dialogue felt stiff and unnatural throughout.,2.69
+280,Beneath Vault,M. Castillo,Literary Fiction,"A quiet meditation on grief, told through a year of a widow's letters she never sends.",Decent premise but the execution was uneven.,3.9
+281,A Harbor Untold,E. Fontaine,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,"Worth a library borrow, maybe not a purchase.",3.28
+282,Beneath Signal,J. Okafor,Horror,"A family moves into a house that remembers every previous owner, and wants one more.",Decent premise but the execution was uneven.,4.1
+283,After Tide,P. Andersson,Science Fiction,Colonists on a terraformed moon discover the planet's ecosystem is quietly adapting to them.,"Worth a library borrow, maybe not a purchase.",3.61
+284,After Ember of Glass,J. Okafor,Romance,Two rival chefs are forced to share a food truck and slowly fall for each other over burnt croissants.,Too many subplots that never really went anywhere.,2.66
+285,Beneath Signal,E. Fontaine,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"It was an okay read, nothing special but not bad either.",4.17
+286,A Silence,T. Marchetti,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,Decent premise but the execution was uneven.,3.82
+287,Beneath Harbor Untold,K. Osei,Biography,The story of a reluctant activist who became the face of a movement she never sought.,Decent premise but the execution was uneven.,3.67
+288,A Vault,J. Okafor,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"A fairly standard entry in the genre, does what it says.",3.68
+289,A Garden,K. Osei,Self-Help,A guide to making better decisions faster by trusting structured intuition.,"I couldn't put this book down, the pacing was perfect.",4.44
+290,Beneath Harbor,E. Fontaine,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,The dialogue felt stiff and unnatural throughout.,3.15
+291,Before Ledger of Glass,S. Lindqvist,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,"A fairly standard entry in the genre, does what it says.",3.61
+292,A Vault,M. Castillo,Self-Help,A guide to making better decisions faster by trusting structured intuition.,The twist at the end genuinely surprised me in the best way.,4.5
+293,Before Tide Rewritten,E. Fontaine,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,"A fairly standard entry in the genre, does what it says.",3.95
+294,The Tide Untold,R. Bhatt,Self-Help,A guide to making better decisions faster by trusting structured intuition.,Beautifully written with characters that felt completely real.,4.32
+295,After Ember,M. Castillo,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"It was an okay read, nothing special but not bad either.",3.92
+296,Beneath Tide of Glass,E. Fontaine,Romance,Two rival chefs are forced to share a food truck and slowly fall for each other over burnt croissants.,The twist at the end genuinely surprised me in the best way.,4.24
+297,After Tide,L. Nakamura,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.","A fairly standard entry in the genre, does what it says.",4.11
+298,A Tide,T. Marchetti,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,I found the main character frustrating and hard to root for.,3.19
+299,After Tide,A. Rowen,Mystery,"When a locked-room murder baffles the police, an amateur sleuth with a photographic memory steps in.",Decent premise but the execution was uneven.,3.69
+300,A Signal of Glass,E. Fontaine,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"I couldn't put this book down, the pacing was perfect.",4.6
+301,The Garden of Glass,L. Nakamura,Mystery,A cold case reopens when new evidence links it to a string of unsolved disappearances.,The dialogue felt stiff and unnatural throughout.,3.0
+302,The Garden,E. Fontaine,Mystery,A cold case reopens when new evidence links it to a string of unsolved disappearances.,Decent premise but the execution was uneven.,3.73
+303,A Signal of Glass,S. Lindqvist,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,"Such an emotionally resonant story, it stayed with me for days.",4.32
+304,Beneath Garden Untold,P. Andersson,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"Such an emotionally resonant story, it stayed with me for days.",4.44
+305,Beneath Silence,L. Nakamura,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,Beautifully written with characters that felt completely real.,4.64
+306,The Ember Rewritten,K. Osei,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"One of the best books I've read this year, highly recommend.",4.27
+307,Beneath Tide of Glass,L. Nakamura,Biography,The untold story of an engineer whose overlooked designs quietly reshaped modern aviation.,The twist at the end genuinely surprised me in the best way.,4.22
+308,A Vault,S. Lindqvist,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"Worth a library borrow, maybe not a purchase.",3.95
+309,After Garden Untold,K. Osei,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,"It was an okay read, nothing special but not bad either.",3.37
+310,Before Garden,T. Marchetti,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,"A fairly standard entry in the genre, does what it says.",3.5
+311,A Garden Rewritten,A. Rowen,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"Some parts were engaging, others felt like filler.",3.39
+312,A Harbor Rewritten,A. Rowen,Horror,"A family moves into a house that remembers every previous owner, and wants one more.","Such an emotionally resonant story, it stayed with me for days.",4.54
+313,Before Ember Untold,L. Nakamura,Fantasy,"An exiled princess bargains with a dying god to reclaim her throne, at a terrible cost.","A fairly standard entry in the genre, does what it says.",3.69
+314,Beneath Vault Rewritten,R. Bhatt,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.",Too many subplots that never really went anywhere.,3.11
+315,Beneath Tide,S. Lindqvist,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.",Decent premise but the execution was uneven.,3.95
+316,Before Tide Untold,A. Rowen,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.","Some parts were engaging, others felt like filler.",3.26
+317,A Vault,L. Nakamura,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,"Some parts were engaging, others felt like filler.",4.07
+318,After Vault of Glass,E. Fontaine,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"Some parts were engaging, others felt like filler.",4.18
+319,Before Vault of Glass,J. Okafor,Science Fiction,Colonists on a terraformed moon discover the planet's ecosystem is quietly adapting to them.,"Such an emotionally resonant story, it stayed with me for days.",4.54
+320,The Silence,K. Osei,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,Decent premise but the execution was uneven.,3.74
+321,A Vault Untold,J. Okafor,Romance,Two rival chefs are forced to share a food truck and slowly fall for each other over burnt croissants.,The dialogue felt stiff and unnatural throughout.,2.98
+322,The Tide,E. Fontaine,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,Disappointing ending after such a strong start.,2.75
+323,Before Tide of Glass,R. Bhatt,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,The plot dragged in the middle and I nearly gave up.,3.13
+324,A Signal Untold,J. Okafor,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,"Worth a library borrow, maybe not a purchase.",3.5
+325,After Garden of Glass,T. Marchetti,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"It was an okay read, nothing special but not bad either.",3.56
+326,After Tide,M. Castillo,Mystery,"When a locked-room murder baffles the police, an amateur sleuth with a photographic memory steps in.","It was an okay read, nothing special but not bad either.",3.84
+327,After Ember,M. Castillo,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.","I couldn't put this book down, the pacing was perfect.",4.76
+328,A Vault Untold,A. Rowen,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,The plot dragged in the middle and I nearly gave up.,2.92
+329,The Ledger Untold,K. Osei,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,I found the main character frustrating and hard to root for.,2.74
+330,After Harbor Untold,J. Okafor,Literary Fiction,An immigrant's fragmented memory of two countries slowly reassembles into a single story.,Decent premise but the execution was uneven.,3.28
+331,Before Ember Rewritten,L. Nakamura,Literary Fiction,An immigrant's fragmented memory of two countries slowly reassembles into a single story.,Beautifully written with characters that felt completely real.,4.22
+332,Beneath Silence,K. Osei,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,"It was an okay read, nothing special but not bad either.",3.78
+333,Before Tide Untold,P. Andersson,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,Disappointing ending after such a strong start.,2.83
+334,Beneath Tide Rewritten,E. Fontaine,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,"A fairly standard entry in the genre, does what it says.",3.33
+335,Beneath Garden,M. Castillo,Biography,The story of a reluctant activist who became the face of a movement she never sought.,I found the main character frustrating and hard to root for.,3.05
+336,After Ember Untold,J. Okafor,Biography,The story of a reluctant activist who became the face of a movement she never sought.,The plot dragged in the middle and I nearly gave up.,3.13
+337,Beneath Harbor of Glass,E. Fontaine,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,Too many subplots that never really went anywhere.,3.07
+338,Before Tide,K. Osei,Self-Help,A guide to making better decisions faster by trusting structured intuition.,Disappointing ending after such a strong start.,2.81
+339,Before Ember Rewritten,M. Castillo,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,Too many subplots that never really went anywhere.,2.72
+340,Before Garden,M. Castillo,Biography,The story of a reluctant activist who became the face of a movement she never sought.,"Worth a library borrow, maybe not a purchase.",3.9
+341,Beneath Signal Rewritten,J. Okafor,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.",Decent premise but the execution was uneven.,3.24
+342,Beneath Vault,R. Bhatt,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,Decent premise but the execution was uneven.,3.66
+343,A Vault,P. Andersson,Self-Help,A guide to making better decisions faster by trusting structured intuition.,"It was an okay read, nothing special but not bad either.",3.21
+344,After Ember Rewritten,T. Marchetti,Biography,The story of a reluctant activist who became the face of a movement she never sought.,"A fairly standard entry in the genre, does what it says.",3.62
+345,Before Garden Rewritten,R. Bhatt,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.","Worth a library borrow, maybe not a purchase.",3.59
+346,After Garden Untold,R. Bhatt,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,"Worth a library borrow, maybe not a purchase.",3.69
+347,A Ledger,M. Castillo,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,Too many subplots that never really went anywhere.,2.82
+348,The Tide Rewritten,E. Fontaine,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,"Some parts were engaging, others felt like filler.",3.22
+349,A Tide Rewritten,R. Bhatt,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,The dialogue felt stiff and unnatural throughout.,3.03
+350,Before Tide,P. Andersson,Self-Help,"Short, science-backed exercises for turning chronic self-doubt into steady confidence.",Disappointing ending after such a strong start.,2.87
+351,The Harbor of Glass,P. Andersson,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,"Some parts were engaging, others felt like filler.",4.07
+352,Before Tide Untold,P. Andersson,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,The twist at the end genuinely surprised me in the best way.,4.71
+353,Beneath Garden,A. Rowen,Romance,Two rival chefs are forced to share a food truck and slowly fall for each other over burnt croissants.,"Such an emotionally resonant story, it stayed with me for days.",4.2
+354,After Ember Rewritten,P. Andersson,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"A fairly standard entry in the genre, does what it says.",3.82
+355,The Vault,J. Okafor,Thriller,An extraction specialist takes one last job that turns out to be a trap years in the making.,"It was an okay read, nothing special but not bad either.",3.55
+356,Beneath Ember Rewritten,J. Okafor,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"Such an emotionally resonant story, it stayed with me for days.",4.27
+357,The Vault Rewritten,T. Marchetti,Self-Help,"Short, science-backed exercises for turning chronic self-doubt into steady confidence.","Some parts were engaging, others felt like filler.",3.59
+358,Beneath Harbor of Glass,M. Castillo,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,Beautifully written with characters that felt completely real.,4.58
+359,A Ember,J. Okafor,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,"Worth a library borrow, maybe not a purchase.",3.76
+360,A Ledger Rewritten,L. Nakamura,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,"A fairly standard entry in the genre, does what it says.",3.72
+361,After Tide,E. Fontaine,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,Decent premise but the execution was uneven.,4.14
+362,The Ledger Untold,M. Castillo,Horror,A small town's annual festival hides a ritual none of the newcomers were warned about.,"Worth a library borrow, maybe not a purchase.",3.61
+363,After Ember,R. Bhatt,Romance,Childhood pen pals reunite as adults and must decide if their letters meant what they hoped.,"Worth a library borrow, maybe not a purchase.",3.71
+364,Beneath Vault,M. Castillo,Literary Fiction,"A quiet meditation on grief, told through a year of a widow's letters she never sends.","Some parts were engaging, others felt like filler.",3.3
+365,A Ember,P. Andersson,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"It was an okay read, nothing special but not bad either.",3.45
+366,A Tide Rewritten,T. Marchetti,Science Fiction,Colonists on a terraformed moon discover the planet's ecosystem is quietly adapting to them.,"A fairly standard entry in the genre, does what it says.",4.0
+367,After Ledger,L. Nakamura,Biography,The untold story of an engineer whose overlooked designs quietly reshaped modern aviation.,"Some parts were engaging, others felt like filler.",3.29
+368,After Silence Untold,J. Okafor,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.",The twist at the end genuinely surprised me in the best way.,4.65
+369,Before Vault Rewritten,S. Lindqvist,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.","Worth a library borrow, maybe not a purchase.",4.11
+370,The Silence of Glass,E. Fontaine,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,"Some parts were engaging, others felt like filler.",3.55
+371,A Vault,K. Osei,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,The twist at the end genuinely surprised me in the best way.,4.2
+372,Before Harbor Untold,K. Osei,Thriller,A cybersecurity analyst discovers the breach she's investigating traces back to her own team.,"One of the best books I've read this year, highly recommend.",4.25
+373,After Garden Rewritten,A. Rowen,Thriller,A journalist's exposé puts her family under surveillance by the very people she's investigating.,I found the main character frustrating and hard to root for.,3.12
+374,Beneath Ember,A. Rowen,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,"It was an okay read, nothing special but not bad either.",3.78
+375,Before Ember,S. Lindqvist,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,Decent premise but the execution was uneven.,4.04
+376,A Silence,J. Okafor,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"Some parts were engaging, others felt like filler.",3.65
+377,Beneath Signal Untold,K. Osei,Literary Fiction,Three siblings reconvene at their childhood home to settle an inheritance and old resentments.,"A fairly standard entry in the genre, does what it says.",3.97
+378,The Signal of Glass,J. Okafor,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,Decent premise but the execution was uneven.,4.14
+379,Beneath Garden Rewritten,J. Okafor,Fantasy,Twin siblings on opposite sides of a war must decide if blood outweighs belief.,"A fairly standard entry in the genre, does what it says.",3.85
+380,After Harbor,L. Nakamura,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,"Some parts were engaging, others felt like filler.",3.73
+381,Beneath Silence,E. Fontaine,Historical Fiction,"During the fall of a 16th-century trading empire, a cartographer race to save a city's maps.","Worth a library borrow, maybe not a purchase.",4.18
+382,After Garden Rewritten,M. Castillo,Historical Fiction,A young telegraph operator becomes an unlikely witness to a nation's turning point.,The twist at the end genuinely surprised me in the best way.,4.34
+383,Beneath Ledger,T. Marchetti,Horror,Researchers at an Arctic station realize the thing they thawed out is still thinking.,"One of the best books I've read this year, highly recommend.",4.39
+384,After Silence,A. Rowen,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,Beautifully written with characters that felt completely real.,4.58
+385,After Garden of Glass,E. Fontaine,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,"One of the best books I've read this year, highly recommend.",4.46
+386,Beneath Signal,R. Bhatt,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,Decent premise but the execution was uneven.,3.68
+387,Beneath Garden Rewritten,L. Nakamura,Mystery,A cold case reopens when new evidence links it to a string of unsolved disappearances.,"It was an okay read, nothing special but not bad either.",4.07
+388,The Ledger,S. Lindqvist,Mystery,"When a locked-room murder baffles the police, an amateur sleuth with a photographic memory steps in.","Worth a library borrow, maybe not a purchase.",3.42
+389,Beneath Harbor Rewritten,A. Rowen,Mystery,A cold case reopens when new evidence links it to a string of unsolved disappearances.,"Worth a library borrow, maybe not a purchase.",4.13
+390,The Harbor,S. Lindqvist,Romance,A wedding planner who doesn't believe in love meets a widower determined to prove her wrong.,"Some parts were engaging, others felt like filler.",3.58
+391,A Harbor,L. Nakamura,Science Fiction,A generation ship's AI begins hiding secrets from the crew as Earth's signal goes silent.,"A fairly standard entry in the genre, does what it says.",3.95
+392,A Ledger Rewritten,E. Fontaine,Science Fiction,"In a near-future city run by algorithms, a glitch reveals a hidden layer of consciousness.","Worth a library borrow, maybe not a purchase.",4.02
+393,A Harbor,M. Castillo,Fantasy,"An exiled princess bargains with a dying god to reclaim her throne, at a terrible cost.","Some parts were engaging, others felt like filler.",4.18
+394,A Signal,T. Marchetti,Biography,The untold story of an engineer whose overlooked designs quietly reshaped modern aviation.,"A fairly standard entry in the genre, does what it says.",3.46
+395,The Signal of Glass,P. Andersson,Literary Fiction,"A quiet meditation on grief, told through a year of a widow's letters she never sends.","A fairly standard entry in the genre, does what it says.",3.89
+396,The Garden Rewritten,L. Nakamura,Fantasy,A librarian discovers her archive is a prison for forgotten myths that are starting to escape.,Decent premise but the execution was uneven.,3.7
+397,Before Silence Untold,P. Andersson,Self-Help,A practical framework for rebuilding focus in a world engineered to fracture it.,Beautifully written with characters that felt completely real.,4.59
+398,Beneath Ledger Rewritten,P. Andersson,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"I couldn't put this book down, the pacing was perfect.",4.66
+399,The Signal of Glass,P. Andersson,Mystery,A jaded detective unravels a web of lies in a fog-choked coastal town after a body washes ashore.,The plot dragged in the middle and I nearly gave up.,2.89
+400,Before Tide Rewritten,K. Osei,Biography,A deeply reported life of a jazz musician who traded fame for artistic freedom.,"It was an okay read, nothing special but not bad either.",4.14

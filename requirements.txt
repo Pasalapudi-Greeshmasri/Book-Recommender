@@ -1,0 +1,17 @@
+# Core (needed to run app.py as shipped)
+pandas
+scikit-learn
+matplotlib
+gradio
+vaderSentiment
+faiss-cpu
+joblib
+
+# Optional upgrade path (see the "UPGRADE PATH" comments in
+# classification.py, sentiment.py, vector_search.py). These are heavier
+# (pull in PyTorch) and need internet access to download pretrained
+# weights on first use -- install only if you want to swap in
+# transformer-based models instead of the TF-IDF/VADER baselines.
+# transformers
+# sentence-transformers
+# torch
